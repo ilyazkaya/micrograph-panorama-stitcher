@@ -1,0 +1,11 @@
+{
+  "title": "Micrograph panorama stitcher",
+  "description": "Stitches microscopy TIFF tiles into calibrated 2D and 3D panoramas.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Capralov, Ilya"
+    }
+  ],
+  "license": "GPL-3.0-only"
+}

@@ -1,0 +1,6 @@
+Xpos:-0.0002089
+Ypos:-0.0002177
+Zpos:3.2e-06
+XpixSize:3.7943e-07
+YpixSize:3.7943e-07
+ZstepSize:1e-06

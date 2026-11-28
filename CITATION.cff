@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this release."
+title: "Micrograph panorama stitcher"
+type: software
+authors:
+  - family-names: Capralov
+    given-names: Ilya
+version: "1.0.0"
+license: GPL-3.0-only
+repository-code: "https://github.com/ilyazkaya/micrograph-panorama-stitcher"
